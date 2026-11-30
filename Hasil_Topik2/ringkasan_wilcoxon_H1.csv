@@ -1,0 +1,4 @@
+fs_target_Hz,n_file,median_err_tanpa_filter_dB,median_err_fir_dB,W,p_value,efek_rank_biserial,H1_diterima
+48000,25,0.421,0.01,325.0,2.9802322387695312e-08,1.0,True
+22050,25,11.018,0.085,325.0,2.9802322387695312e-08,1.0,True
+16000,25,13.76,1.986,324.0,5.960464477539063e-08,0.994,True

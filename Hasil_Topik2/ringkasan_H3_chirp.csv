@@ -1,0 +1,7 @@
+fs_target_Hz,metode,n_valid,n_chirp_hilang,median_selisih_pct,maks_selisih_pct,p_value_(<5%),H3_diterima
+48000,fir,23,1,0.0,77.5,5.714499239921989e-05,True
+22050,fir,20,4,0.0,39.216,0.0004188623197076766,True
+16000,fir,17,7,0.0,683.333,0.09127145203600534,False
+48000,tanpa_filter,23,1,0.0,0.83,1.2582565263609448e-06,True
+22050,tanpa_filter,24,0,0.0,0.83,1.5195065510898407e-06,True
+16000,tanpa_filter,23,1,0.0,1.674,2.5242439089120287e-06,True

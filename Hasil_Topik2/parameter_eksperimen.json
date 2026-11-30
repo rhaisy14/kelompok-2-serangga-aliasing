@@ -1,0 +1,31 @@
+{
+  "MIN_FS": 96000,
+  "N_PER_SP": 5,
+  "TARGET_FS": [
+    48000,
+    22050,
+    16000
+  ],
+  "FIR_TAPS": 129,
+  "FIR_CUTOFF_x_fs_baru": 0.45,
+  "FIR_window": "hamming",
+  "MAX_DUR_S": 30,
+  "BASE_FS": 96000,
+  "SEEDS": [
+    42,
+    100,
+    2026
+  ],
+  "n_splits": 5,
+  "SPESIES": [
+    "Gryllus campestris",
+    "Oecanthus pellucens",
+    "Chorthippus biguttulus",
+    "Tettigonia viridissima",
+    "Phaneroptera nana"
+  ],
+  "SVM": "RBF, C=1, gamma=scale",
+  "MFCC": "20 koef, mean+std, 64 mel, win 25 ms, hop 10 ms",
+  "welch_df_Hz": 50,
+  "chirp_env_fs": 2000
+}
