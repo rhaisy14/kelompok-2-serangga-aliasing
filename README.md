@@ -9,7 +9,10 @@
 - Meisya Peni Nurulita - 09011282429056
 - Mayyada Shafira - 09011282429065
 - M. Nouval - 09011282429070
-- 
+- Ahmad Yusra Ihsanudin -
+- Bagas Perdana Putra -
+- Fitri Cristina Simamarta -
+- M. Bariq Al Faiz
 
 ## Ringkasan
 Penelitian ini mengukur pengaruh penurunan sample rate (48; 22,05; 16 kHz) dan filter
