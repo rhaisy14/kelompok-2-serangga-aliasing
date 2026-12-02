@@ -9,9 +9,9 @@
 - Meisya Peni Nurulita - 09011282429056
 - Mayyada Shafira - 09011282429065
 - M. Nouval - 09011282429070
-- Ahmad Yusra Ihsanudin -
-- Bagas Perdana Putra -
-- Fitri Cristina Simamarta -
+- Ahmad Yusra Ihsanuddin - 09011382429150
+- Bagas Perdana Putra - 09011382429157
+- Fitri Cristina Simamarta - 09011282429046
 - M. Bariq Al Faiz
 
 ## Ringkasan
